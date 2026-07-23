@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 0a0bc4c6e3831c54196af5306fdd4587
+  - enabled: 1
+    path: Assets/Scenes/WorldMap.unity
+    guid: 2480b21c52ac5124496cb2a9db973188
+  - enabled: 1
+    path: Assets/Scenes/LevelList.unity
+    guid: 6775ca5756cf11c4aa53789e33326e97
+  - enabled: 1
+    path: Assets/Scenes/Easy Levels/LevelE1.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/Easy Levels/LevelE2.unity
+    guid: eb5fae49c5ff9964a8aeac9be5ccc76f
+  - enabled: 1
+    path: Assets/Scenes/Easy Levels/LevelE3.unity
+    guid: 98a544c20e6cd9145b1d884d9cdffbbe
+  - enabled: 1
+    path: Assets/Scenes/Easy Levels/LevelE4.unity
+    guid: 201dfff2fa46e0f419b6ee697a04859e
+  - enabled: 1
+    path: Assets/Scenes/Medium Levels/LevelM1.unity
+    guid: 6729aa1d20fbb264c856059af0451c6c
+  - enabled: 1
+    path: Assets/Scenes/Medium Levels/LevelM2.unity
+    guid: 52bd9d72ea27a3c47a55a3f929108485
+  - enabled: 1
+    path: Assets/Scenes/Medium Levels/LevelM3.unity
+    guid: c44303877b7fda449a1d599d5c2a315d
+  - enabled: 1
+    path: Assets/Scenes/Medium Levels/LevelM4.unity
+    guid: 0ca4151d69f14694c915702e2b00c05b
+  - enabled: 1
+    path: Assets/Scenes/Medium Levels/LevelM5.unity
+    guid: 2f3a6d1e578bbad4ba9dcbf8d010c8c5
+  - enabled: 1
+    path: Assets/Scenes/Medium Levels/LevelM6.unity
+    guid: ce02256e75412ce44833c2773f00f5c6
+  - enabled: 1
+    path: Assets/Scenes/Medium Levels/LevelM7.unity
+    guid: c5844611bfa6cb046ab195a78c3eef72
+  - enabled: 1
+    path: Assets/Scenes/Hard Levels/LevelH1.unity
+    guid: 7b23085ddd205db4a8195af61e234b3c
+  - enabled: 1
+    path: Assets/Scenes/Hard Levels/LevelH2.unity
+    guid: 3c314c567c983c04898f3ce313c7f8bd
+  - enabled: 1
+    path: Assets/Scenes/Hard Levels/LevelH3.unity
+    guid: 349a38ae94a2c70409161802194f1248
+  - enabled: 1
+    path: Assets/Scenes/Hard Levels/LevelH4.unity
+    guid: ea245a91322ed3d4697dd8bd58cbb2e1
+  - enabled: 1
+    path: Assets/Scenes/Hard Levels/LevelH5.unity
+    guid: e5da3863209e033419511211aa577553
+  - enabled: 1
+    path: Assets/Scenes/Hard Levels/LevelH6.unity
+    guid: 9ac140190da9e8746bf4ad008c96a254
+  - enabled: 1
+    path: Assets/Scenes/Hard Levels/LevelH7.unity
+    guid: 23e7543b0efce224eae413a68ab28253
+  - enabled: 1
+    path: Assets/Scenes/Hard Levels/LevelH8.unity
+    guid: e47d604522b423a4ea4d7b72b498c737
+  - enabled: 1
+    path: Assets/Scenes/Hard Levels/LevelH9.unity
+    guid: 6409e55e569a38a44b733e961b5a28f8
+  m_configObjects: {}

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\8887B\\CGDD 4303\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17C88AB9-B2BE-5A5F-1F7E-9C4C1CA0467F}|Assembly-CSharp.csproj|c:\\users\\8887b\\cgdd 4303\\assets\\scripts\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C88AB9-B2BE-5A5F-1F7E-9C4C1CA0467F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\party.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C88AB9-B2BE-5A5F-1F7E-9C4C1CA0467F}|Assembly-CSharp.csproj|c:\\users\\8887b\\cgdd 4303\\assets\\scripts\\worldmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C88AB9-B2BE-5A5F-1F7E-9C4C1CA0467F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\worldmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C88AB9-B2BE-5A5F-1F7E-9C4C1CA0467F}|Assembly-CSharp.csproj|c:\\users\\8887b\\cgdd 4303\\assets\\scripts\\leveldatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C88AB9-B2BE-5A5F-1F7E-9C4C1CA0467F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\leveldatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C88AB9-B2BE-5A5F-1F7E-9C4C1CA0467F}|Assembly-CSharp.csproj|c:\\users\\8887b\\cgdd 4303\\assets\\scripts\\leveldatabasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C88AB9-B2BE-5A5F-1F7E-9C4C1CA0467F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\leveldatabasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WorldMap.cs",
+              "DocumentMoniker": "C:\\Users\\8887B\\CGDD 4303\\Assets\\Scripts\\WorldMap.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\WorldMap.cs",
+              "ToolTip": "C:\\Users\\8887B\\CGDD 4303\\Assets\\Scripts\\WorldMap.cs",
+              "RelativeToolTip": "Assets\\Scripts\\WorldMap.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAAJkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:22:22.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Party.cs",
+              "DocumentMoniker": "C:\\Users\\8887B\\CGDD 4303\\Assets\\Scripts\\Party.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Party.cs",
+              "ToolTip": "C:\\Users\\8887B\\CGDD 4303\\Assets\\Scripts\\Party.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Party.cs",
+              "ViewState": "AgIAAOcCAAAAAAAAAAAqwBcDAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:21:53.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LevelDatabaseManager.cs",
+              "DocumentMoniker": "C:\\Users\\8887B\\CGDD 4303\\Assets\\Scripts\\LevelDatabaseManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelDatabaseManager.cs",
+              "ToolTip": "C:\\Users\\8887B\\CGDD 4303\\Assets\\Scripts\\LevelDatabaseManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelDatabaseManager.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAQwG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:22:06.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LevelDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\8887B\\CGDD 4303\\Assets\\Scripts\\LevelDatabase.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelDatabase.cs",
+              "ToolTip": "C:\\Users\\8887B\\CGDD 4303\\Assets\\Scripts\\LevelDatabase.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:22:05.477Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
