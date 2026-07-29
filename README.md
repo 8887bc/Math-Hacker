@@ -1,12 +1,12 @@
-**SUMMARY**
+## Summary
 
 Math Hacker is an educational turn-based puzzle game built in Unity where players defeat enemies by constructing arithmetic equations from randomly generated numbers and a limited set of mathematical operators. Players must create equations that exactly match (or come close to) the target value before enemies deplete their health.
 	
-**WHY THIS WAS MADE**
+## Why This Was Made
 	
 I built this game over the course of a semester for an Educational Game Design course.
 	
-**FEATURES**
+## Features
 
 - Turn-Based Combat
 - Random Generation
@@ -15,16 +15,23 @@ I built this game over the course of a semester for an Educational Game Design c
 - Level List
 - Save System
 
-**TECHNOLOGIES**
+## Technologies
 
 - Unity 2022.3.46f1
 - C#
 - Git
 
-**POTENTIAL IMPROVEMENTS**
+## Potential Improvements
 
 Things I'd change or add: 
 - Add a proper settings menu (audio, display, etc.).
 - Expand playtesting and implement more systematic testing to identify gameplay and balance issues.
 - Improve rendering through custom shaders and more polished visual effects.
 - Use more conventional level progression and unlocking.
+
+## Screenshots/Gifs
+
+![Main Menu](Assets/Screenshots/Screenshot_MathHacker_MainMenu.png)
+![Difficulty](Assets/Screenshots/Screenshot_MathHacker_Difficulty.png)
+![Level](Assets/Screenshots/Screenshot_MathHacker_Level.png)
+![Demo](Assets/Screenshots/Gif_MathHacker.gif)
