@@ -29,9 +29,11 @@ Things I'd change or add:
 - Improve rendering through custom shaders and more polished visual effects.
 - Use more conventional level progression and unlocking.
 
-## Screenshots/Gifs
+## Screenshots/Video
 
-![Main Menu](Assets/Screenshots/Screenshot_MathHacker_MainMenu.png)
+**Video:**
+[![Demo](Assets/Screenshots/Screenshot_MathHacker_MainMenu.png)](https://youtu.be/wXIijk-Avfo)
+
+**Screenshots:**
 ![Difficulty](Assets/Screenshots/Screenshot_MathHacker_Difficulty.png)
 ![Level](Assets/Screenshots/Screenshot_MathHacker_Level.png)
-![Demo](Assets/Screenshots/Gif_MathHacker.gif)
